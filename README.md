@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi there, I'm Ben! 👋
 
-<!--
-**arcbxzheng23/arcbxzheng23** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Master of Science in Information Management (MSIM) candidate at the University of Washington. I sit at the intersection of product management, business strategy, and data engineering—using data to build and scale impactful product features.
 
-Here are some ideas to get you started:
+- 📈 **Looking for:** Product Management, Business Intelligence, and Data Analyst roles.
+- 🎓 **Education:** MSIM @ University of Washington (Expected June 2027)
+- 📍 **Location:** Seattle, WA
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Tech Stack & Skills
+- **Product Management:** Agile/Scrum, Product Requirement Documents (PRDs), A/B Testing, User Research
+- **Data Analytics & BI:** SQL (PostgreSQL, MySQL), Python (Pandas, NumPy, Scikit-Learn), Tableau, Power BI
+- **Tools & Infrastructure:** Git/GitHub, Docker, AWS (S3, EC2)
+
+---
+
+## 🚀 Featured Projects
+*✨ Currently building out data pipelines and product specs. Check back soon for my upcoming data analysis and PM projects!*
