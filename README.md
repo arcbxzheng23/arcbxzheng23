@@ -1,19 +1,12 @@
-# Hi there, I'm Ben! 👋
+# Hi, I'm Ben
 
-I am a Master of Science in Information Management (MSIM) candidate at the University of Washington. I sit at the intersection of product management, business strategy, and data engineering—using data to build and scale impactful product features.
+MSIM candidate at the University of Washington (June 2027). I turn messy data into clear decisions with SQL, Python, and Tableau. Looking for data and business analyst roles.
 
-- 📈 **Looking for:** Product Management, Business Intelligence, and Data Analyst roles.
-- 🎓 **Education:** MSIM @ University of Washington (Expected June 2027)
-- 📍 **Location:** Seattle, WA
+## Featured projects
 
----
+- **[Late deliveries and 1-star reviews at Olist](https://arcbxzheng23.github.io/)**: late orders get a 1-star review 7x as often (46% vs 6.6%). Python, SQL, DuckDB, Tableau.
+- **[Medicare inpatient cost variation](https://github.com/arcbxzheng23/cms-medicare-cost-variation)**: Databricks lakehouse pipeline on 146K CMS records, with 32 validation checks (in progress). Spark SQL, Python, Delta Lake.
 
-## 🛠️ Tech Stack & Skills
-- **Product Management:** Agile/Scrum, Product Requirement Documents (PRDs), A/B Testing, User Research
-- **Data Analytics & BI:** SQL (PostgreSQL, MySQL), Python (Pandas, NumPy, Scikit-Learn), Tableau, Power BI
-- **Tools & Infrastructure:** Git/GitHub, Docker, AWS (S3, EC2)
+**Stack:** SQL, Python (Pandas, statsmodels), Tableau, Power BI, Databricks
 
----
-
-## 🚀 Featured Projects
-*✨ Currently building out data pipelines and product specs. Check back soon for my upcoming data analysis and PM projects!*
+[LinkedIn](https://www.linkedin.com/in/bencheng23/) · [Portfolio](https://arcbxzheng23.github.io/)
